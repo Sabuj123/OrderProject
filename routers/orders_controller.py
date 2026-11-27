@@ -1,7 +1,7 @@
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.orm import Session
 
-from db import SessionLocal, get_db
+from db import SessionLocal
 from models.order_model import Order_Class
 from util.schema import OrderCreate, OrderUpdate, OrderPatch, OrderResponse
 from service.order_service import OrderService
